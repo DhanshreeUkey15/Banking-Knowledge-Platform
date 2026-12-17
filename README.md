@@ -63,4 +63,9 @@ streamlit run app.py
 \## Author
 
 Dhanshree Ukey
+## Live Project Demo
+
+[Click Here to Access Live Demo](https://banking-knowledge-platform-dj2oqwqjrvyskghry3gkzr.streamlit.app/)
+
+This AI-assisted personal demo is deployed on Streamlit Cloud and demonstrates banking document retrieval using Python, NLP, cosine similarity, and PDF processing.
 
